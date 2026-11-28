@@ -1,4 +1,12 @@
-# python-google-calendar-sample
+<p align="center"><img src="docs/assets/banner.png" alt="python-google-calendar-sample: A Python command-line app that shows your upcoming Google Calendar events" width="880"></p>
+
+<p align="center"><strong>A Python command-line app that shows your upcoming Google Calendar events</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/python-google-calendar-sample" alt="License"></a> <a href="https://github.com/conao3/python-google-calendar-sample/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-google-calendar-sample?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>python-google-calendar-sample</h1>
 
 A Python sample application demonstrating how to interact with the Google Calendar API.
 
