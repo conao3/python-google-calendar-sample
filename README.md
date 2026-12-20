@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/banner.png" alt="python-google-calendar-sample: A Python command-line app that shows your upcoming Google Calendar events" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="google-calendar-sample: A Python command-line app that shows your upcoming Google Calendar events" width="880"></p>
 
 <p align="center"><strong>A Python command-line app that shows your upcoming Google Calendar events</strong></p>
 
@@ -6,7 +6,7 @@
 
 <p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
 
-<h1>python-google-calendar-sample</h1>
+<h1>google-calendar-sample</h1>
 
 A Python sample application demonstrating how to interact with the Google Calendar API.
 
